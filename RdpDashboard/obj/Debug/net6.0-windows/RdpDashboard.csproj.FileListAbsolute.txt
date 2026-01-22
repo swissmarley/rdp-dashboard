@@ -1,0 +1,12 @@
+\\wsl.localhost\Ubuntu\home\swissmarley\rdp-dashboard\RdpDashboard\obj\Debug\net6.0-windows\MainWindow.baml
+\\wsl.localhost\Ubuntu\home\swissmarley\rdp-dashboard\RdpDashboard\obj\Debug\net6.0-windows\SettingsWindow.baml
+\\wsl.localhost\Ubuntu\home\swissmarley\rdp-dashboard\RdpDashboard\obj\Debug\net6.0-windows\App.baml
+\\wsl.localhost\Ubuntu\home\swissmarley\rdp-dashboard\RdpDashboard\obj\Debug\net6.0-windows\MainWindow.g.cs
+\\wsl.localhost\Ubuntu\home\swissmarley\rdp-dashboard\RdpDashboard\obj\Debug\net6.0-windows\SettingsWindow.g.cs
+\\wsl.localhost\Ubuntu\home\swissmarley\rdp-dashboard\RdpDashboard\obj\Debug\net6.0-windows\App.g.cs
+\\wsl.localhost\Ubuntu\home\swissmarley\rdp-dashboard\RdpDashboard\obj\Debug\net6.0-windows\RdpDashboard_MarkupCompile.cache
+\\wsl.localhost\Ubuntu\home\swissmarley\rdp-dashboard\RdpDashboard\obj\Debug\net6.0-windows\RdpDashboard.g.resources
+\\wsl.localhost\Ubuntu\home\swissmarley\rdp-dashboard\RdpDashboard\obj\Debug\net6.0-windows\RdpDashboard.GeneratedMSBuildEditorConfig.editorconfig
+\\wsl.localhost\Ubuntu\home\swissmarley\rdp-dashboard\RdpDashboard\obj\Debug\net6.0-windows\RdpDashboard.AssemblyInfoInputs.cache
+\\wsl.localhost\Ubuntu\home\swissmarley\rdp-dashboard\RdpDashboard\obj\Debug\net6.0-windows\RdpDashboard.AssemblyInfo.cs
+\\wsl.localhost\Ubuntu\home\swissmarley\rdp-dashboard\RdpDashboard\obj\Debug\net6.0-windows\RdpDashboard.csproj.CoreCompileInputs.cache
