@@ -156,6 +156,7 @@ public partial class MainWindow : Window
         {
             app.IsSelected = false;
         }
+        AppsList.SelectedItem = null;
         AppsList.Items.Refresh();
     }
 
